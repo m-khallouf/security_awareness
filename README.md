@@ -86,10 +86,6 @@ security-awareness/
 - Application code: MIT
 - Fonts: [SIL Open Font License 1.1](public/fonts/OFL.txt)
 
-## Security Notice
-- **Never commit real API keys, secrets, or database files.**
-- Sensitive files are listed in `.gitignore`.
-
 ## Acknowledgements
 - [SolidJS](https://www.solidjs.com/)
 - [Express.js](https://expressjs.com/)
